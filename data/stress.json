@@ -1,14 +1,14 @@
 {
- "score": 21.4,
+ "score": 28.6,
  "indikatoren": [
   {
    "name": "VIX (Angstindex)",
    "einheit": "Punkte",
    "quelle": "Yahoo",
    "regel": "unter 20 ruhig, 20–30 erhöht, ab 30 Stress",
-   "wert": 18.46,
-   "stufe": 0,
-   "datum": "2026-12-03"
+   "wert": 20.51,
+   "stufe": 1,
+   "datum": "2026-12-04"
   },
   {
    "name": "VIX / VIX3M (Kurvenform)",
@@ -42,9 +42,9 @@
    "einheit": "%-Pkt.",
    "quelle": "FRED",
    "regel": "über 0,5 ruhig, 0–0,5 erhöht, unter 0 invers",
-   "wert": 0.21,
+   "wert": 0.22,
    "stufe": 1,
-   "datum": "2026-12-02"
+   "datum": "2026-12-03"
   },
   {
    "name": "Finanzstress-Index (St. Louis Fed)",
@@ -67,5 +67,5 @@
  ],
  "geladen": 7,
  "gesamt": 7,
- "erzeugt_utc": "2026-12-03 21:45"
+ "erzeugt_utc": "2026-12-04 11:13"
 }

@@ -1,7 +1,7 @@
 {
  "stufe": 2,
  "name": "Gemischtes Bild",
- "score": 57.3,
+ "score": 54.9,
  "teile": [
   {
    "name": "Breite S&P 500",
@@ -13,7 +13,7 @@
    "name": "Stress",
    "urteil": "ruhig",
    "farbe": "gruen",
-   "wert": 79
+   "wert": 71
   },
   {
    "name": "Weltmärkte",
@@ -32,5 +32,5 @@
   "Das ist ein Lagebild, kein Kauf- oder Verkaufssignal. Dein 20-Jahre-Sparplan hängt nicht an dieser Ampel."
  ],
  "stress_stufe": 0,
- "erzeugt_utc": "2026-12-03 21:45"
+ "erzeugt_utc": "2026-12-04 11:13"
 }
