@@ -11,13 +11,15 @@
   {
    "id": "dax",
    "name": "DAX 40"
+  },
+  {
+   "id": "dow",
+   "name": "Dow Jones"
   }
  ],
- "fehler": [
-  "Dow Jones: Liste fehlgeschlagen (keine passende Tabelle. en.wikipedia.org/List_of_Dow_Jones_Industrial_Average_companies: HTTPError ; en.wikipedia.org: keine passende Tabelle: 0,1(10) | Year,Closing valu,Net change(131) | vteComponent,vteComponent(1) | vteMajor sto,vteMajor sto(8) | vteStock mar,vteStock mar(34) | 0)"
- ],
+ "fehler": [],
  "hinweise": [
-  "DAX 40: Kurse enden am 03.12., ein Handelstag älter als bei den anderen Märkten"
+  "DAX 40: Kurse enden am 04.12., ein Handelstag älter als bei den anderen Märkten"
  ],
- "erzeugt_utc": "2026-12-05 03:46"
+ "erzeugt_utc": "2026-12-08 03:12"
 }
