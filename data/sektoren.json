@@ -3,69 +3,69 @@
   {
    "sektor": "Health Care",
    "n": 59,
-   "anteil": 64.4,
-   "vor_5_tagen": 61.0
+   "anteil": 62.7,
+   "vor_5_tagen": 47.5
   },
   {
    "sektor": "Consumer Staples",
    "n": 32,
-   "anteil": 62.5,
-   "vor_5_tagen": 53.1
-  },
-  {
-   "sektor": "Materials",
-   "n": 24,
-   "anteil": 45.8,
-   "vor_5_tagen": 41.7
+   "anteil": 59.4,
+   "vor_5_tagen": 56.2
   },
   {
    "sektor": "Financials",
    "n": 77,
-   "anteil": 42.9,
-   "vor_5_tagen": 53.2
+   "anteil": 48.1,
+   "vor_5_tagen": 51.9
+  },
+  {
+   "sektor": "Materials",
+   "n": 24,
+   "anteil": 41.7,
+   "vor_5_tagen": 41.7
   },
   {
    "sektor": "Industrials",
    "n": 81,
-   "anteil": 42.0,
-   "vor_5_tagen": 34.6
+   "anteil": 38.3,
+   "vor_5_tagen": 40.7
+  },
+  {
+   "sektor": "Consumer Discretionary",
+   "n": 48,
+   "anteil": 35.4,
+   "vor_5_tagen": 31.2
   },
   {
    "sektor": "Real Estate",
    "n": 30,
-   "anteil": 36.7,
+   "anteil": 33.3,
    "vor_5_tagen": 33.3
-  },
-  {
-   "sektor": "Consumer Discretionary",
-   "n": 47,
-   "anteil": 34.0,
-   "vor_5_tagen": 31.9
-  },
-  {
-   "sektor": "Utilities",
-   "n": 30,
-   "anteil": 26.7,
-   "vor_5_tagen": 13.3
-  },
-  {
-   "sektor": "Information Technology",
-   "n": 76,
-   "anteil": 23.7,
-   "vor_5_tagen": 21.1
   },
   {
    "sektor": "Communication Services",
    "n": 22,
-   "anteil": 22.7,
+   "anteil": 27.3,
    "vor_5_tagen": 22.7
   },
   {
-   "sektor": "Energy",
-   "n": 20,
-   "anteil": 15.0,
+   "sektor": "Information Technology",
+   "n": 76,
+   "anteil": 26.3,
    "vor_5_tagen": 25.0
+  },
+  {
+   "sektor": "Utilities",
+   "n": 30,
+   "anteil": 23.3,
+   "vor_5_tagen": 16.7
+  },
+  {
+   "sektor": "Energy",
+   "n": 21,
+   "anteil": 14.3,
+   "vor_5_tagen": 28.6
   }
  ],
- "erzeugt_utc": "2026-12-08 03:12"
+ "erzeugt_utc": "2026-12-09 07:42"
 }
