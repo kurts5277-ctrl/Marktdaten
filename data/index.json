@@ -9,15 +9,13 @@
    "name": "Nasdaq 100"
   },
   {
-   "id": "dax",
-   "name": "DAX 40"
-  },
-  {
    "id": "dow",
    "name": "Dow Jones"
   }
  ],
- "fehler": [],
+ "fehler": [
+  "DAX 40: Liste fehlgeschlagen (keine passende Tabelle. en.wikipedia.org/DAX: HTTPError)"
+ ],
  "hinweise": [],
- "erzeugt_utc": "2026-12-11 12:02"
+ "erzeugt_utc": "2026-12-12 12:20"
 }
