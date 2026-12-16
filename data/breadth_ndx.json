@@ -1,13 +1,17 @@
 {
- "score": 13.1,
- "ueber_50_tage_pct": 23.2,
+ "score": 20.2,
+ "ueber_50_tage_pct": 29.3,
  "ueber_200_tage_pct": 39.4,
- "neue_trendsignale": 0,
- "trendbrueche": 7,
+ "neue_trendsignale": 3,
+ "trendbrueche": 4,
  "ueberkauft_pct": 0.0,
- "ueberverkauft_pct": 3.0,
+ "ueberverkauft_pct": 2.0,
  "aktien_bewertet": 99,
  "verlauf": [
+  {
+   "date": "2026-11-02",
+   "score": 27.3
+  },
   {
    "date": "2026-11-03",
    "score": 24.2
@@ -123,15 +127,11 @@
   {
    "date": "2026-12-14",
    "score": 20.2
-  },
-  {
-   "date": "2026-12-15",
-   "score": 13.1
   }
  ],
  "universum": "Nasdaq 100",
- "stand_kurse": "2026-12-15",
- "erzeugt_utc": "2026-12-15 16:50",
+ "stand_kurse": "2026-12-14",
+ "erzeugt_utc": "2026-12-16 10:13",
  "angefragt": 101,
  "geladen": 101,
  "fehlend": [],
