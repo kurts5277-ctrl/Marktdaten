@@ -6,7 +6,7 @@
    "einheit": "Punkte",
    "quelle": "Yahoo",
    "regel": "unter 20 ruhig, 20–30 erhöht, ab 30 Stress",
-   "wert": 24.46,
+   "wert": 23.77,
    "stufe": 1,
    "datum": "2026-12-16"
   },
@@ -15,9 +15,9 @@
    "einheit": "Verhältnis",
    "quelle": "Yahoo",
    "regel": "ab 1,0 = Backwardation (akuter Stress)",
-   "wert": 0.98,
+   "wert": 0.97,
    "stufe": 1,
-   "datum": "2026-12-14"
+   "datum": "2026-12-16"
   },
   {
    "name": "Kreditspread Hochzins (HY)",
@@ -64,12 +64,12 @@
    "einheit": "%",
    "quelle": "Yahoo",
    "regel": "bis -5 % ruhig, -5 bis -10 % erhöht, darunter Korrektur",
-   "wert": -10.67,
+   "wert": -10.81,
    "stufe": 2,
-   "datum": "2026-12-14"
+   "datum": "2026-12-16"
   }
  ],
  "geladen": 3,
  "gesamt": 7,
- "erzeugt_utc": "2026-12-16 10:14"
+ "erzeugt_utc": "2026-12-17 03:17"
 }
