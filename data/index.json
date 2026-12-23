@@ -19,7 +19,9 @@
  ],
  "fehler": [],
  "hinweise": [
-  "DAX 40: Kurse enden am 18.12., ein Handelstag älter als bei den anderen Märkten"
+  "Nasdaq 100: Kurse enden am 21.12., ein Handelstag älter als bei den anderen Märkten",
+  "DAX 40: Kurse enden am 21.12., ein Handelstag älter als bei den anderen Märkten",
+  "Dow Jones: Kurse enden am 21.12., ein Handelstag älter als bei den anderen Märkten"
  ],
- "erzeugt_utc": "2026-12-22 03:57"
+ "erzeugt_utc": "2026-12-23 03:20"
 }
