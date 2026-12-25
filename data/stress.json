@@ -1,23 +1,23 @@
 {
- "score": 16.7,
+ "score": 0.0,
  "indikatoren": [
   {
    "name": "VIX (Angstindex)",
    "einheit": "Punkte",
    "quelle": "Yahoo",
    "regel": "unter 20 ruhig, 20–30 erhöht, ab 30 Stress",
-   "wert": 15.68,
+   "wert": 14.82,
    "stufe": 0,
-   "datum": "2026-12-23"
+   "datum": "2026-12-24"
   },
   {
    "name": "VIX / VIX3M (Kurvenform)",
    "einheit": "Verhältnis",
    "quelle": "Yahoo",
    "regel": "ab 1,0 = Backwardation (akuter Stress)",
-   "wert": 0.82,
+   "wert": 0.79,
    "stufe": 0,
-   "datum": "2026-12-23"
+   "datum": "2026-12-24"
   },
   {
    "name": "Kreditspread Hochzins (HY)",
@@ -64,12 +64,12 @@
    "einheit": "%",
    "quelle": "Yahoo",
    "regel": "bis -5 % ruhig, -5 bis -10 % erhöht, darunter Korrektur",
-   "wert": -5.63,
-   "stufe": 1,
-   "datum": "2026-12-23"
+   "wert": -4.96,
+   "stufe": 0,
+   "datum": "2026-12-24"
   }
  ],
  "geladen": 3,
  "gesamt": 7,
- "erzeugt_utc": "2026-12-24 03:18"
+ "erzeugt_utc": "2026-12-25 03:10"
 }

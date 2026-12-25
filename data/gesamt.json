@@ -1,36 +1,36 @@
 {
- "stufe": 2,
- "name": "Gemischtes Bild",
- "score": 53.4,
+ "stufe": 3,
+ "name": "Überwiegend freundlich",
+ "score": 61.9,
  "teile": [
   {
    "name": "Breite S&P 500",
    "urteil": "schwach",
    "farbe": "rot",
-   "wert": 31
+   "wert": 36
   },
   {
    "name": "Stress",
    "urteil": "ruhig",
    "farbe": "gruen",
-   "wert": 83
+   "wert": 100
   },
   {
    "name": "Weltmärkte",
    "urteil": "gemischt",
    "farbe": "gelb",
-   "wert": 46
+   "wert": 50
   }
  ],
  "einordnung": [
   "Kredit- und Angstmärkte sind ruhig.",
-  "Im S&P 500 läuft nur eine Minderheit der Aktien im Aufwärtstrend (31 %).",
-  "5 von 14 wichtigen Aktienindizes weltweit sind im Aufwärtstrend, 6 im Abwärtstrend.",
-  "Halbleiter liegen 33 % und der Nasdaq 100 11 % unter ihrem Hoch.",
+  "Im S&P 500 läuft nur eine Minderheit der Aktien im Aufwärtstrend (36 %).",
+  "6 von 14 wichtigen Aktienindizes weltweit sind im Aufwärtstrend, 6 im Abwärtstrend.",
+  "Halbleiter liegen 33 % und der Nasdaq 100 10 % unter ihrem Hoch.",
   "Meine Einordnung: Die Teile widersprechen sich. Der Druck sitzt in einzelnen Bereichen, nicht im ganzen Markt. Er kommt vor allem aus Tech und Chips.",
   "Das trifft deinen S&P-Tech-ETF (iShares S&P 500 Information Technology) direkt, deinen Welt-ETF (Vanguard FTSE All-World) nur teilweise, weil Tech dort nur ein Teil ist.",
   "Das ist ein Lagebild, kein Kauf- oder Verkaufssignal. Dein 20-Jahre-Sparplan hängt nicht an dieser Ampel."
  ],
  "stress_stufe": 0,
- "erzeugt_utc": "2026-12-24 03:18"
+ "erzeugt_utc": "2026-12-25 03:10"
 }
