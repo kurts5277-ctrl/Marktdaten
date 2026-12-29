@@ -1,17 +1,13 @@
 {
- "score": 35.6,
- "ueber_50_tage_pct": 54.8,
- "ueber_200_tage_pct": 60.0,
- "neue_trendsignale": 22,
- "trendbrueche": 1,
- "ueberkauft_pct": 2.8,
+ "score": 35.0,
+ "ueber_50_tage_pct": 53.8,
+ "ueber_200_tage_pct": 61.0,
+ "neue_trendsignale": 8,
+ "trendbrueche": 11,
+ "ueberkauft_pct": 2.4,
  "ueberverkauft_pct": 0.6,
  "aktien_bewertet": 500,
  "verlauf": [
-  {
-   "date": "2026-11-12",
-   "score": 41.6
-  },
   {
    "date": "2026-11-13",
    "score": 41.4
@@ -127,11 +123,15 @@
   {
    "date": "2026-12-24",
    "score": 35.6
+  },
+  {
+   "date": "2026-12-28",
+   "score": 35.0
   }
  ],
  "universum": "S&P 500",
- "stand_kurse": "2026-12-24",
- "erzeugt_utc": "2026-12-26 03:03",
+ "stand_kurse": "2026-12-28",
+ "erzeugt_utc": "2026-12-29 04:39",
  "angefragt": 503,
  "geladen": 503,
  "fehlend": [],
