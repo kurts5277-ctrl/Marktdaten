@@ -1,17 +1,13 @@
 {
  "score": 33.3,
  "ueber_50_tage_pct": 36.7,
- "ueber_200_tage_pct": 66.7,
+ "ueber_200_tage_pct": 63.3,
  "neue_trendsignale": 0,
- "trendbrueche": 1,
+ "trendbrueche": 0,
  "ueberkauft_pct": 3.3,
  "ueberverkauft_pct": 3.3,
  "aktien_bewertet": 30,
  "verlauf": [
-  {
-   "date": "2026-11-17",
-   "score": 40.0
-  },
   {
    "date": "2026-11-18",
    "score": 36.7
@@ -127,11 +123,15 @@
   {
    "date": "2026-12-30",
    "score": 33.3
+  },
+  {
+   "date": "2026-12-31",
+   "score": 33.3
   }
  ],
  "universum": "Dow Jones",
- "stand_kurse": "2026-12-30",
- "erzeugt_utc": "2026-12-31 03:43",
+ "stand_kurse": "2026-12-31",
+ "erzeugt_utc": "2027-01-01 03:49",
  "angefragt": 30,
  "geladen": 30,
  "fehlend": [],
